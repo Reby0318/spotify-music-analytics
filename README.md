@@ -6,7 +6,7 @@ A data-driven exploration of 551K+ Spotify tracks analyzing audio features, lyri
 
 - **551,443 tracks** across 3,000+ genres, 12 detected emotions, and 9 playlist context tags
 - **Emotion classification** from audio features using Random Forest and Gradient Boosting
-- **ANOVA, Pearson correlation, and t-tests** validate all key findings
+- **ANOVA, Pearson correlation, and t-tests** on audio features, genres and popularity
 - **15 publication-quality visualizations** embedded in a professional report
 - **17-section Word document** covering EDA, statistical testing, ML, and strategic recommendations
 
@@ -64,11 +64,13 @@ To reproduce:
 
 ## Key Findings
 
-- **Sadness dominates** the emotional landscape across tracks, reflecting the music industry's lean toward emotionally resonant content
-- **Audio features encode emotions** — the ML classifier predicts lyrical emotion from audio features alone with meaningful accuracy
-- **Energy and Danceability** are the strongest audio correlates of popularity
+- **Joy is the most common emotion** (37.9% of tracks), followed by sadness (31.0%)
+- **Audio features encode emotions** — the ML classifier predicts lyrical emotion with 44.5% accuracy, only modestly better than always guessing joy
+- **Audio features barely explain popularity.** Danceability (r = 0.108) and energy (r = 0.047) account for about 1.2% and 0.2% of its variation
 - **Genre-emotion signatures** exist — different genres carry distinct emotional fingerprints
-- **All hypothesis tests** confirm statistically significant relationships between audio features, genres, emotions, and popularity
+- **Significant does not mean important.** With 551,000 tracks, even tiny differences pass a significance test
+
+*Corrected December 2026. The Word report still describes energy and danceability as popularity drivers; the figures above replace that reading.*
 
 ## Author
 
